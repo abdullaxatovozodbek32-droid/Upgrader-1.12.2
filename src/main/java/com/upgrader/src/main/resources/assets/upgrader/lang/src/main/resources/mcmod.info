@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "upgrader",
+    "name": "Upgrader",
+    "description": "Upgrade your Minecraft items!",
+    "version": "1.0",
+    "mcversion": "1.12.2",
+    "authorList": ["Upgrader"],
+    "credits": "Created for Minecraft Forge",
+    "url": "",
+    "updateUrl": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
